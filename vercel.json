@@ -1,0 +1,16 @@
+{
+  "projects": [
+    {
+      "name": "frontend",
+      "buildCommand": "npm run build",
+      "outputDirectory": "dist",
+      "rootDirectory": "frontend"
+    },
+    {
+      "name": "backend",
+      "buildCommand": "npm run build",
+      "outputDirectory": "dist",
+      "rootDirectory": "backend"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "saludcaribe-shop-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspace=frontend",
+    "preview": "npm run preview --workspace=frontend",
+    "lint": "npm run lint --workspace=frontend",
+    "format": "npm run format --workspace=frontend",
+    "install:all": "npm install --workspace=frontend --workspace=backend"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}
