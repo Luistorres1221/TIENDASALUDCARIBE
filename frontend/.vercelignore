@@ -1,0 +1,15 @@
+.git
+.gitignore
+README.md
+DEPLOYMENT.md
+ESTRUCTURA.md
+setup.sh
+.env
+.env.local
+node_modules
+npm-debug.log
+yarn-error.log
+.vs
+.vscode
+.idea
+backend
