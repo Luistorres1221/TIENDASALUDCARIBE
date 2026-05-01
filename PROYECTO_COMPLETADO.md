@@ -147,10 +147,10 @@ git push origin main
 
 | Recurso | URL |
 |---------|-----|
-| GitHub Repo | https://github.com/Luistorres1221/SALUDCARIBE-SHOP |
+| GitHub Repo | https://github.com/Luistorres1221/TIENDASALUDCARIBE |
 | Vercel Deploy | https://vercel.com/new |
 | Supabase Console | https://app.supabase.com |
-| GitHub Actions | https://github.com/Luistorres1221/SALUDCARIBE-SHOP/actions |
+| GitHub Actions | https://github.com/Luistorres1221/TIENDASALUDCARIBE/actions |
 
 ## 💡 Pro Tips
 

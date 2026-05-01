@@ -140,8 +140,11 @@ NODE_ENV=production
 
 ## 📚 Documentación Adicional
 
+- **[Guía Rápida Vercel](./VERCEL_QUICKSTART.md)**
 - **[Guía de Despliegue Detallada](./DEPLOYMENT.md)**
 - **[Estructura del Proyecto](./ESTRUCTURA.md)**
+- **[Seguridad](./SECURITY.md)**
+- **[GitHub Actions](./GITHUB_ACTIONS.md)**
 
 ## 🛠️ Scripts Disponibles
 

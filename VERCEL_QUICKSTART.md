@@ -19,14 +19,14 @@ https://vercel.com/dashboard
 - Click en "Import Git Repository"
 
 ### 3️⃣ Seleccionar Repositorio
-- Busca: `SALUDCARIBE-SHOP`
+- Busca: `TIENDASALUDCARIBE`
 - Click en "Import"
 
 ### 4️⃣ Configuración del Proyecto
 
 | Campo | Valor |
 |-------|-------|
-| **Project Name** | saludcaribe-shop-frontend |
+| **Project Name** | tiendasaludcaribe-frontend |
 | **Framework Preset** | Vite ✨ |
 | **Root Directory** | `./frontend` |
 | **Build Command** | `npm run build` |
@@ -63,7 +63,7 @@ VITE_API_URL=<tu_api_url_o_local>
 
 Tu sitio estará disponible en:
 ```
-https://saludcaribe-shop.vercel.app
+https://tiendasaludcaribe.vercel.app
 ```
 
 (O el nombre que hayas puesto en "Project Name")
@@ -82,7 +82,7 @@ Desde ahora, cada vez que hagas push a `main`:
 ```bash
 git add .
 git commit -m "Update"
-git push origin main
+git push origin master
 ```
 
 Vercel construirá y desplegará automáticamente ⚡

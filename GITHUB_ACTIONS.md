@@ -12,7 +12,7 @@ Este proyecto incluye un workflow de GitHub Actions que:
 ```bash
 # En tu máquina local
 vercel login
-vercel link --project saludcaribe-shop-frontend
+vercel link --project tiendasaludcaribe-frontend
 ```
 
 Esto creará `.vercel/project.json` con:
@@ -21,7 +21,7 @@ Esto creará `.vercel/project.json` con:
 
 ### 2️⃣ Agregar Secrets a GitHub
 
-Ir a: `https://github.com/Luistorres1221/SALUDCARIBE-SHOP/settings/secrets/actions`
+Ir a: `https://github.com/Luistorres1221/TIENDASALUDCARIBE/settings/secrets/actions`
 
 Agregar estos secrets:
 
@@ -76,7 +76,7 @@ El workflow se ejecuta cuando:
 ```
 ✅ Build successful! Files: 125
 ✅ Deploy to Vercel completed
-URL: https://saludcaribe-shop.vercel.app
+URL: https://tiendasaludcaribe.vercel.app
 ```
 
 ## 🚀 Flujo de Despliegue
@@ -130,8 +130,8 @@ deploy:
 
 En `.github/workflows/deploy.yml`:
 ```yaml
-if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-   # Cambiar 'main' por tu rama
+if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+   # Cambiar 'master' por tu rama
 ```
 
 ### Agregar más steps
@@ -141,7 +141,7 @@ Ejemplo - Enviar notificación en Slack:
 - name: Notify Slack
   run: |
     curl -X POST ${{ secrets.SLACK_WEBHOOK }} \
-      -d "Despliegue completado: https://saludcaribe-shop.vercel.app"
+      -d "Despliegue completado: https://tiendasaludcaribe.vercel.app"
 ```
 
 ## ✨ Próximos Pasos
